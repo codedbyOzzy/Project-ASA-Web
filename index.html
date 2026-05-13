@@ -3,75 +3,182 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ASA — The AI-Native Operating System Layer</title>
-    <meta name="description" content="ASA is an operational ecosystem designed for reliable AI execution. Not a chatbot, not a wrapper. The future of autonomous desktop intelligence.">
+    <title>PROJECT ASA — The AI-Native Operating System Layer</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="bg-grid"></div>
-    <div class="ambient-glow"></div>
+    <div class="ambient-glow g1"></div>
+    <div class="ambient-glow g2"></div>
 
     <div class="container">
+        <!-- Navigation -->
         <nav>
-            <div class="logo">ASA</div>
-            <div class="mono">v1.0.0_DEV</div>
+            <div class="logo">PROJECT ASA</div>
+            <div class="nav-links mono">
+                <a href="#vision">The Vision</a>
+                <a href="#engine">The Engine</a>
+                <a href="#architecture">Blueprint</a>
+                <span class="status-dot"></span> <span class="blink">SYNCING_CORE</span>
+            </div>
         </nav>
 
+        <!-- Hero Section -->
         <section class="hero">
-            <div class="badge mono">Operational Intelligence</div>
-            <h1>The Operating Layer for Artificial Intelligence.</h1>
-            <p>ASA is an execution platform, not a chatbot. A deterministic system built to manage your digital existence while you sleep.</p>
-            
-            <form class="waitlist-form">
-                <input type="email" placeholder="Enter your email for early access" required>
-                <button type="submit">Join Waitlist</button>
-            </form>
-        </section>
-
-        <section class="features">
-            <div class="feature-card">
-                <div class="mono" style="margin-bottom: 1rem;">01 / Execution</div>
-                <h3>Deterministic Action</h3>
-                <p>Intelligence is distributed, but control is centralized. ASA uses LLMs as reasoning helpers, not system brains.</p>
+            <div class="badge-wrapper">
+                <div class="badge mono">Version 1.0.0_Stark</div>
             </div>
-            <div class="feature-card">
-                <div class="mono" style="margin-bottom: 1rem;">02 / Verification</div>
-                <h3>Verified Outcomes</h3>
-                <p>Every action follows a strict lifecycle. From planning to execution and multi-step verification. No room for hallucinations.</p>
-            </div>
-            <div class="feature-card">
-                <div class="mono" style="margin-bottom: 1rem;">03 / Autonomy</div>
-                <h3>Silent Operation</h3>
-                <p>A personal digital operator that works natively on your desktop. Gmail, Calendar, Browser, and File System integration.</p>
+            <h1 class="reveal-text">Beyond the Assistant.<br><span class="accent-text">The Operator.</span></h1>
+            <p class="hero-desc">ASA is not a chatbot. It is a deterministic execution layer that lives between your intent and your machine.</p>
+            <div class="hero-btns">
+                <a href="#vision" class="btn primary">Initialize System</a>
+                <a href="https://github.com/codedbyOzzy" class="btn secondary">Access Source</a>
             </div>
         </section>
 
-        <section class="architecture-section">
-            <div class="mono">System Blueprint</div>
-            <h2 style="font-size: 3rem; margin-top: 1rem;">Built on Reliability.</h2>
-            
-            <div class="arch-box">
-                <div class="arch-layers">
-                    <div class="layer">UI LAYER: Timeline, Approvals, State</div>
-                    <div class="layer">ORCHESTRATION: Task Manager, Event Bus</div>
-                    <div class="layer">AGENT LAYER: Planner, Executor, Verifier</div>
-                    <div class="layer">EXECUTION: Tool Registry, Action Queue</div>
-                    <div class="layer">INTEGRATION: Gmail, Desktop, API Hub</div>
-                    <div class="layer">SYSTEM LAYER: Local Runtime, SQLite</div>
+        <!-- The Narrative Section: Problem -->
+        <section class="section" id="vision">
+            <div class="content-reveal">
+                <div class="mono cyan">01 / The Paradigm Shift</div>
+                <h2 class="section-title">The era of passive AI is over.</h2>
+                <div class="split-info">
+                    <div class="info-block">
+                        <p>Most AI is trapped in a box. It can talk, it can suggest, but it cannot <strong>do</strong>. It doesn't know your files, it can't feel your workflow, and it certainly can't be trusted with the keys to your digital life.</p>
+                    </div>
+                    <div class="info-block">
+                        <p>PROJECT ASA changes the fundamental nature of computing. We are building the <strong>Operating Layer</strong> that treats the desktop as its native environment, turning every application into an extension of your thought.</p>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <section class="hero" style="min-height: 50vh;">
-            <h2 style="font-size: 2.5rem; margin-bottom: 2rem;">Ready for the next layer of the OS?</h2>
-            <form class="waitlist-form">
-                <input type="email" placeholder="Secure your spot in the ecosystem" required>
-                <button type="submit">Get Access</button>
-            </form>
+        <!-- The Engine (Visual Mockup) -->
+        <section class="section" id="engine">
+            <div class="mono gold">02 / The Cognitive Engine</div>
+            <h2 class="section-title">Distributed Intelligence. Centralized Control.</h2>
+            
+            <div class="engine-grid">
+                <div class="engine-card">
+                    <div class="card-icon">P</div>
+                    <h4>The Planner</h4>
+                    <p>Decomposes abstract intent into high-fidelity sub-tasks. It maps the dependencies, identifies the tools, and constructs the execution graph.</p>
+                    <ul class="mono-list">
+                        <li>Intent Parsing</li>
+                        <li>Context Retrieval</li>
+                        <li>Task Decomposition</li>
+                    </ul>
+                </div>
+                <div class="engine-card">
+                    <div class="card-icon">E</div>
+                    <h4>The Executor</h4>
+                    <p>The hands of the system. It interacts with APIs, manipulates the file system, and navigates UIs with pixel-perfect precision.</p>
+                    <ul class="mono-list">
+                        <li>Action Dispatching</li>
+                        <li>Tool Integration</li>
+                        <li>Secure Credentials</li>
+                    </ul>
+                </div>
+                <div class="engine-card">
+                    <div class="card-icon">V</div>
+                    <h4>The Verifier</h4>
+                    <p>The conscience of ASA. It checks every output against expected outcomes. If the goal isn't met, it triggers self-correction loops.</p>
+                    <ul class="mono-list">
+                        <li>Outcome Validation</li>
+                        <li>Self-Correction</li>
+                        <li>Risk Assessment</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Timeline (The Immersive Part) -->
+        <section class="section">
+            <div class="mono cyan">03 / Operational Pulse</div>
+            <h2 class="section-title">A minute in the life of ASA.</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="time mono">14:00</div>
+                    <div class="event">
+                        <h4>Intent Received</h4>
+                        <p>"Prepare my expense report from last week's trip and send it to finance."</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time mono">14:01</div>
+                    <div class="event">
+                        <h4>The Planner Acts</h4>
+                        <p>Identifies 12 receipts in Gmail, 3 PDF invoices in 'Downloads', and retrieves the Finance team email from Slack.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time mono">14:03</div>
+                    <div class="event">
+                        <h4>Execution Loop</h4>
+                        <p>ASA parses invoice data, fills the CSV template, and attaches files. Deterministic, zero-hallucination extraction.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time mono">14:05</div>
+                    <div class="event green-border">
+                        <h4>Verification & Delivery</h4>
+                        <p>Checksums verified. Amount totals confirmed. Email sent. Task completed autonomously.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bento Tech -->
+        <section class="section">
+            <div class="mono blue">04 / The Infrastructure</div>
+            <div class="bento-layout">
+                <div class="bento-box b1">
+                    <h3>Rust Core</h3>
+                    <p>Blazing fast performance with memory safety at the heart of the system.</p>
+                </div>
+                <div class="bento-box b2">
+                    <h3>Local First</h3>
+                    <p>Your data never leaves your machine. Privacy by architectural design.</p>
+                </div>
+                <div class="bento-box b3">
+                    <h3>Web-Native UI</h3>
+                    <p>A beautiful, responsive interface built with React and Tailwind.</p>
+                </div>
+                <div class="bento-box b4">
+                    <h3>API-First Connectors</h3>
+                    <p>Direct integration with 50+ enterprise services from day one.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Architecture Recap -->
+        <section class="architecture-section" id="architecture">
+            <div class="mono">The Blueprint</div>
+            <h2 class="section-title" style="margin: 0 auto 4rem auto;">6 Layers of Reliability.</h2>
+            <div class="arch-box">
+                <div class="arch-layers">
+                    <div class="layer">UI LAYER: Command Line, Visual Timeline, Approval Gates</div>
+                    <div class="layer">ORCHESTRATION: Workflow Orchestrator, Deterministic Event Bus</div>
+                    <div class="layer">AGENT LAYER: Multi-Agent Logic, Risk Scorer, Verification Engine</div>
+                    <div class="layer">EXECUTION: Action Dispatcher, Tool Registry, Toolkits</div>
+                    <div class="layer">INTEGRATION: Gmail, G-Cal, Browser-Use, Desktop Win32</div>
+                    <div class="layer">SYSTEM LAYER: Local SQL, Memory Vault, Cloud Reasoning</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Call -->
+        <section class="hero" style="min-height: 60vh;">
+            <h2 style="font-size: 3.5rem; margin-bottom: 2rem;">Computing, re-imagined.</h2>
+            <p style="margin-bottom: 3rem;">PROJECT ASA is currently in private development. The era of the Operator is beginning.</p>
+            <div class="hero-btns">
+                <a href="#" class="btn primary">Follow the Progress</a>
+                <a href="#vision" class="btn secondary">Back to Top</a>
+            </div>
         </section>
 
         <footer>
-            <p>&copy; 2026 ASA Project. Built by <a href="#" style="color: white; text-decoration: none; font-weight: 600;">Ozzy</a>. All rights reserved.</p>
+            <div class="logo" style="margin-bottom: 1rem; opacity: 0.5;">PROJECT ASA</div>
+            <p>&copy; 2026. Built with absolute precision for humanity.</p>
         </footer>
     </div>
 
